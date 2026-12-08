@@ -312,12 +312,19 @@ document.addEventListener('DOMContentLoaded', () => {
     'walmart-services',
     'etsy-services',
     'shopify-services',
+    'onbuy-services',
     'tiktok-shop-services'
   ];
 
   const servicePages = [
     'services',
+    'ecommerce-management',
     'digital-marketing-services',
+    'creative-store-optimization',
+    'business-support-ai-assistants'
+  ];
+
+  const formationPages = [
     'uk-company-formation',
     'us-company-formation'
   ];
@@ -343,7 +350,24 @@ document.addEventListener('DOMContentLoaded', () => {
     } else if (servicePages.includes(pageName)) {
       document.querySelectorAll('.desktop-nav .nav-link, .mobile-nav .mobile-nav-link').forEach(l => {
         const txt = l.textContent.trim().toLowerCase();
-        if (txt.startsWith('service')) {
+        if (txt.includes('service')) {
+          l.classList.add('active');
+          const mobileParent = l.closest('.mobile-nav-has-submenu');
+          if (mobileParent) {
+            mobileParent.classList.add('open');
+            const toggle = mobileParent.querySelector('.mobile-submenu-toggle');
+            if (toggle) toggle.setAttribute('aria-expanded', 'true');
+          }
+        }
+      });
+      document.querySelectorAll('.dropdown-link, .mobile-sublink').forEach(sub => {
+        const h = (sub.getAttribute('href') || '').replace(/\.html$/, '');
+        if (h === pageName) sub.classList.add('active');
+      });
+    } else if (formationPages.includes(pageName)) {
+      document.querySelectorAll('.desktop-nav .nav-link, .mobile-nav .mobile-nav-link').forEach(l => {
+        const txt = l.textContent.trim().toLowerCase();
+        if (txt.includes('formation')) {
           l.classList.add('active');
           const mobileParent = l.closest('.mobile-nav-has-submenu');
           if (mobileParent) {

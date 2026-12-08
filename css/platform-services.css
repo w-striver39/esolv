@@ -72,6 +72,16 @@
   --theme-badge-bg: rgba(254, 44, 85, 0.12);
 }
 
+/* OnBuy UK Theme */
+.theme-onbuy {
+  --theme-accent: #009fe3;
+  --theme-accent-bright: #38bdf8;
+  --theme-glow: rgba(0, 159, 227, 0.35);
+  --theme-gradient: linear-gradient(135deg, #38bdf8 0%, #009fe3 50%, #f6027e 100%);
+  --theme-border: rgba(0, 159, 227, 0.3);
+  --theme-badge-bg: rgba(0, 159, 227, 0.14);
+}
+
 /* ==========================================================================
    UNIVERSAL CONTAINER & BREADCRUMBS
    ========================================================================== */

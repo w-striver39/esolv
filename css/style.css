@@ -4429,18 +4429,19 @@ main, section, footer, header {
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 12px;
+  gap: 10px;
   margin-bottom: 18px;
+  position: relative;
 }
 
-/* Step Badges */
+/* Step Badges (Compact Step Indicator) */
 .step-badge {
-  width: 48px;
-  height: 48px;
+  width: 28px;
+  height: 28px;
   border-radius: 50%;
   color: #ffffff;
   font-family: var(--font-display);
-  font-size: 1.15rem;
+  font-size: 0.72rem;
   font-weight: 800;
   display: flex;
   align-items: center;
@@ -4479,30 +4480,50 @@ main, section, footer, header {
 }
 
 .step-icon {
+  width: 62px;
+  height: 62px;
+  border-radius: 18px;
+  background: rgba(0, 119, 255, 0.08);
+  border: 1.5px solid rgba(0, 119, 255, 0.22);
+  box-shadow: 0 8px 20px rgba(0, 119, 255, 0.1);
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: transform var(--transition-bounce);
+  transition: transform var(--transition-bounce), background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.step-icon svg {
+  width: 34px;
+  height: 34px;
 }
 
 .process-step-item:hover .step-icon {
-  transform: scale(1.15);
+  transform: scale(1.12);
+  background: rgba(0, 119, 255, 0.14);
+  box-shadow: 0 12px 26px rgba(0, 119, 255, 0.2);
 }
 
-/* Connecting Arrow */
+/* Connecting Arrow (Centered Vertically with Step Icons) */
 .process-arrow {
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-top: 14px;
-  width: 44px;
+  margin-top: 0;
+  height: 62px;
+  width: 52px;
   flex-shrink: 0;
 }
 
 .arrow-svg {
   width: 100%;
-  height: auto;
-  opacity: 0.85;
+  height: 20px;
+  opacity: 0.9;
+  animation: processArrowPulse 2.4s ease-in-out infinite;
+}
+
+@keyframes processArrowPulse {
+  0%, 100% { transform: translateX(0); opacity: 0.75; }
+  50% { transform: translateX(3px); opacity: 1; }
 }
 
 /* Typography */

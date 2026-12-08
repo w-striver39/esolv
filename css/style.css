@@ -932,10 +932,10 @@ main, section, footer, header {
   background: rgba(2, 6, 18, 0.75);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
-  z-index: 105;
+  z-index: 10050;
   opacity: 0;
   visibility: hidden;
-  transition: opacity var(--transition-smooth), visibility var(--transition-smooth);
+  transition: opacity 0.25s ease, visibility 0.25s ease;
 }
 
 .mobile-drawer-backdrop.active {
@@ -952,11 +952,11 @@ main, section, footer, header {
   background: #040e25;
   border-left: 1px solid rgba(56, 189, 248, 0.2);
   box-shadow: -10px 0 35px rgba(0, 0, 0, 0.6);
-  z-index: 110;
+  z-index: 10060;
   display: flex;
   flex-direction: column;
-  padding: 24px;
-  transition: transform var(--transition-smooth);
+  padding: 24px 24px 32px;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
   overflow-y: auto;
 }
 

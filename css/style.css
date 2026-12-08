@@ -3446,24 +3446,26 @@ main, section, footer, header {
   align-items: center;
   justify-content: center;
   z-index: 3;
+  overflow: visible;
 }
 
 .dm-marketer-svg,
 .dm-hero-3d-img {
-  width: 100%;
-  max-width: 380px;
+  width: 115%;
+  max-width: 540px;
   height: auto;
   object-fit: contain;
-  mix-blend-mode: lighten;
-  -webkit-mask-image: radial-gradient(circle at center, #000000 54%, transparent 90%);
-  mask-image: radial-gradient(circle at center, #000000 54%, transparent 90%);
-  filter: drop-shadow(0 18px 34px rgba(0, 119, 255, 0.25));
+  mix-blend-mode: screen;
+  -webkit-mask-image: radial-gradient(ellipse 65% 65% at 50% 50%, #000000 34%, transparent 72%);
+  mask-image: radial-gradient(ellipse 65% 65% at 50% 50%, #000000 34%, transparent 72%);
+  filter: brightness(0.92) contrast(1.22) saturate(1.15);
   animation: dm3dFloat 5.5s ease-in-out infinite;
   transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
 }
 
 .dm-visual-card:hover .dm-hero-3d-img {
-  transform: scale(1.04) translateY(-4px);
+  transform: scale(1.05) translateY(-4px);
 }
 
 @keyframes dm3dFloat {

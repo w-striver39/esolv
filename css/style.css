@@ -4527,13 +4527,21 @@ main, section, footer, header {
 }
 
 /* Typography */
+.process-title-row {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
 .process-step-title {
   font-family: var(--font-display);
   font-size: 1.25rem;
   font-weight: 800;
   color: #0a1629;
   line-height: 1.25;
-  margin-bottom: 8px;
+  margin-bottom: 0;
   letter-spacing: -0.01em;
 }
 

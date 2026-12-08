@@ -396,28 +396,9 @@
 /* ==========================================================================
    FLOATING QUICK-ACTION LEAD DOCK (1-Click Away)
    ========================================================================== */
-.floating-lead-dock {
-  position: fixed;
-  bottom: 24px;
-  right: 24px;
-  z-index: 999;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  background: rgba(10, 2, 24, 0.88);
-  border: 1px solid rgba(0, 119, 255, 0.35);
-  padding: 8px 12px;
-  border-radius: 9999px;
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5), 0 0 25px rgba(0, 119, 255, 0.2);
-  transition: all var(--transition-smooth);
-}
 
-.floating-lead-dock:hover {
-  border-color: rgba(0, 119, 255, 0.7);
-  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.6), 0 0 35px rgba(0, 119, 255, 0.35);
-}
+
+
 
 .dock-pulse-pill {
   display: flex;
@@ -1182,18 +1163,7 @@
     grid-template-columns: 1fr;
   }
 
-  .floating-lead-dock {
-    bottom: 0;
-    left: 0;
-    right: 0;
-    border-radius: 0;
-    border-left: none;
-    border-right: none;
-    border-bottom: none;
-    justify-content: space-around;
-    padding: 10px 14px;
-    background: rgba(10, 2, 24, 0.95);
-  }
+  
 
   .dock-pulse-pill {
     display: none;

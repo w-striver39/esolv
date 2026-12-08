@@ -475,4 +475,27 @@ document.addEventListener('DOMContentLoaded', () => {
       });
     }
   });
+
+  // --- 9. Floating Lead Dock: Hide on Desktop When Footer Appears ---
+  const leadDock = document.getElementById('leadDock') || document.querySelector('.floating-lead-dock');
+  const siteFooter = document.querySelector('footer.site-footer');
+
+  if (leadDock && siteFooter) {
+    const updateDockFooterVisibility = () => {
+      if (window.innerWidth > 1024) {
+        const footerRect = siteFooter.getBoundingClientRect();
+        if (footerRect.top <= window.innerHeight - 20) {
+          leadDock.classList.add('dock-hidden-footer');
+        } else {
+          leadDock.classList.remove('dock-hidden-footer');
+        }
+      } else {
+        leadDock.classList.remove('dock-hidden-footer');
+      }
+    };
+
+    window.addEventListener('scroll', updateDockFooterVisibility, { passive: true });
+    window.addEventListener('resize', updateDockFooterVisibility);
+    updateDockFooterVisibility();
+  }
 });

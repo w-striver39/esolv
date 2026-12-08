@@ -20,28 +20,9 @@
 /* ==========================================================================
    FLOATING QUICK-ACTION LEAD DOCK (Client 1-Click Away)
    ========================================================================== */
-.floating-lead-dock {
-  position: fixed !important;
-  bottom: 24px !important;
-  right: 24px !important;
-  z-index: 9999 !important;
-  display: flex !important;
-  align-items: center !important;
-  gap: 8px !important;
-  background: rgba(10, 2, 24, 0.88) !important;
-  border: 1px solid rgba(0, 119, 255, 0.35) !important;
-  padding: 8px 12px !important;
-  border-radius: 9999px !important;
-  backdrop-filter: blur(16px) !important;
-  -webkit-backdrop-filter: blur(16px) !important;
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5), 0 0 25px rgba(0, 119, 255, 0.2) !important;
-  transition: all var(--transition-smooth, 0.3s ease) !important;
-}
 
-.floating-lead-dock:hover {
-  border-color: rgba(0, 119, 255, 0.7) !important;
-  box-shadow: 0 20px 48px rgba(0, 0, 0, 0.6), 0 0 35px rgba(0, 119, 255, 0.35) !important;
-}
+
+
 
 .dock-pulse-pill {
   display: flex !important;

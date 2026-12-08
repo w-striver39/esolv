@@ -6843,7 +6843,7 @@ main, section, footer, header {
   color: #ffffff !important;
 }
 
-/* Tablet & Phone: Always Centered Floating Pill */
+/* Tablet & Phone: Always Centered Compact Floating Pill */
 @media (max-width: 1024px) {
   .floating-lead-dock {
     bottom: 16px !important;
@@ -6853,7 +6853,8 @@ main, section, footer, header {
     width: max-content !important;
     max-width: calc(100vw - 24px) !important;
     border-radius: 9999px !important;
-    padding: 8px 12px !important;
+    padding: 6px 8px !important;
+    gap: 6px !important;
     justify-content: center !important;
     background: rgba(10, 2, 24, 0.92) !important;
   }
@@ -6866,9 +6867,14 @@ main, section, footer, header {
     display: none !important;
   }
 
+  .dock-action-btn {
+    width: 34px !important;
+    height: 34px !important;
+  }
+
   .dock-cta-pill {
-    padding: 8px 14px !important;
-    font-size: 0.78rem !important;
+    padding: 7px 13px !important;
+    font-size: 0.74rem !important;
   }
 }
 

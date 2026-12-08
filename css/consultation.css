@@ -866,7 +866,9 @@
    ========================================================================== */
 .consult-faq-sec {
   padding: 90px 0;
-  background: #0f0524;
+  background: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
 }
 
 .faq-container-narrow {
@@ -875,17 +877,19 @@
 }
 
 .faq-item-consult {
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
   border-radius: 14px;
   margin-bottom: 14px;
   overflow: hidden;
   transition: all 0.25s ease;
+  box-shadow: 0 4px 14px rgba(10, 22, 41, 0.03);
 }
 
 .faq-item-consult.active {
-  border-color: rgba(0, 119, 255, 0.4);
-  background: rgba(255, 255, 255, 0.05);
+  border-color: #0077ff;
+  background: #ffffff;
+  box-shadow: 0 10px 26px rgba(0, 119, 255, 0.08);
 }
 
 .faq-question-consult {
@@ -896,10 +900,10 @@
   justify-content: space-between;
   background: none;
   border: none;
-  color: #ffffff;
+  color: #0a1629;
   font-family: var(--font-heading, 'Outfit', sans-serif);
   font-size: 1.08rem;
-  font-weight: 600;
+  font-weight: 700;
   text-align: left;
   cursor: pointer;
 }
@@ -912,14 +916,14 @@
 
 .faq-item-consult.active .faq-icon-arrow {
   transform: rotate(180deg);
-  color: #00f0ff;
+  color: #f6027e;
 }
 
 .faq-answer-consult {
   padding: 0 24px 22px;
   font-size: 0.95rem;
   line-height: 1.7;
-  color: #94a3b8;
+  color: #475569;
   display: none;
 }
 
@@ -928,22 +932,24 @@
 }
 
 /* ==========================================================================
-   RAPID DIRECT CHANNELS / EMERGENCY CALL
+   RAPID DIRECT CHANNELS / EMERGENCY CALL (White Backdrop — Distinct from Footer)
    ========================================================================== */
 .direct-channels-sec {
   padding: 70px 0 90px;
-  background: #0a0218;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
 }
 
 .channels-box {
-  background: linear-gradient(135deg, rgba(0, 119, 255, 0.15), rgba(246, 2, 126, 0.12));
-  border: 1px solid rgba(0, 119, 255, 0.35);
+  background: linear-gradient(135deg, #0b1c3d 0%, #102a5c 52%, #1d1042 100%);
+  border: 1px solid rgba(56, 189, 248, 0.35);
   border-radius: 24px;
   padding: 45px 40px;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 30px;
+  box-shadow: 0 24px 55px rgba(10, 22, 41, 0.22);
 }
 
 .channels-text h3 {

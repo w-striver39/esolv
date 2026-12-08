@@ -691,25 +691,34 @@ input:checked + .slider-round:before {
 }
 
 /* ==========================================================================
-   PRICING FAQ ACCORDION
+   PRICING FAQ ACCORDION (Light Surface for Distinct Footer Separation)
    ========================================================================== */
 .pricing-faq-sec {
   padding: 90px 0;
-  background: #0f0524;
+  background: #f8fafc;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
 }
 
 .pricing-faq-item {
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
   border-radius: 14px;
   margin-bottom: 14px;
   overflow: hidden;
   transition: all 0.25s ease;
+  box-shadow: 0 4px 14px rgba(10, 22, 41, 0.03);
+}
+
+.pricing-faq-item:hover {
+  border-color: rgba(0, 119, 255, 0.35);
+  transform: translateY(-2px);
 }
 
 .pricing-faq-item.active {
-  border-color: rgba(0, 119, 255, 0.4);
-  background: rgba(255, 255, 255, 0.05);
+  border-color: #0077ff;
+  background: #ffffff;
+  box-shadow: 0 10px 26px rgba(0, 119, 255, 0.08);
 }
 
 .pricing-faq-btn {
@@ -720,10 +729,10 @@ input:checked + .slider-round:before {
   justify-content: space-between;
   background: none;
   border: none;
-  color: #ffffff;
+  color: #0a1629;
   font-family: var(--font-heading, 'Outfit', sans-serif);
   font-size: 1.08rem;
-  font-weight: 600;
+  font-weight: 700;
   text-align: left;
   cursor: pointer;
 }
@@ -735,14 +744,14 @@ input:checked + .slider-round:before {
 
 .pricing-faq-item.active .faq-arrow-icon {
   transform: rotate(180deg);
-  color: #00f0ff;
+  color: #f6027e;
 }
 
 .pricing-faq-ans {
   padding: 0 24px 22px;
   font-size: 0.95rem;
   line-height: 1.7;
-  color: #94a3b8;
+  color: #475569;
   display: none;
 }
 
@@ -751,22 +760,29 @@ input:checked + .slider-round:before {
 }
 
 /* ==========================================================================
-   FINAL CTA BOX
+   FINAL CTA BOX (White Backdrop + Vibrant Card — Distinct from Footer)
    ========================================================================== */
 .pricing-cta-sec {
   padding: 90px 0;
-  background: linear-gradient(180deg, #0f0524 0%, #0a0218 100%);
+  background: #ffffff;
   text-align: center;
+  border-bottom: 1px solid #e2e8f0;
 }
 
 .pricing-cta-box {
-  background: linear-gradient(135deg, rgba(0, 119, 255, 0.18), rgba(246, 2, 126, 0.15));
-  border: 1px solid rgba(0, 119, 255, 0.35);
+  background: linear-gradient(135deg, #0b1c3d 0%, #102a5c 52%, #1d1042 100%);
+  border: 1px solid rgba(56, 189, 248, 0.35);
   border-radius: 28px;
-  padding: 55px 40px;
-  max-width: 860px;
+  padding: 60px 40px;
+  max-width: 900px;
   margin: 0 auto;
-  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 28px 60px rgba(10, 22, 41, 0.22);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease;
+}
+
+.pricing-cta-box:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 34px 72px rgba(10, 22, 41, 0.28);
 }
 
 /* Responsive Breakpoints */

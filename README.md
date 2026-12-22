@@ -1,6 +1,6 @@
-# Esolv - E-Commerce Solutions Website
+# Ezysolv - E-Commerce Solutions Website
 
-A pixel-accurate, high-performance, and 100% mobile/tablet-responsive multi-page website for Esolv.
+A pixel-accurate, high-performance, and 100% mobile/tablet-responsive multi-page website for Ezysolv.
 
 ---
 
@@ -14,7 +14,7 @@ A pixel-accurate, high-performance, and 100% mobile/tablet-responsive multi-page
 ## 📁 Complete Project Structure
 
 ```
-Esolv/
+Ezysolv/
 ├── index.html                    # Homepage
 ├── about.html                    # About Us
 ├── services.html                 # Services Directory

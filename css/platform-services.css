@@ -1,7 +1,7 @@
 /* ==========================================================================
-   ESOLV - E-COMMERCE PLATFORM SERVICES MASTER STYLESHEET
+   EZYSOLV - E-COMMERCE PLATFORM SERVICES MASTER STYLESHEET
    Supports: eBay, Walmart, Etsy, Shopify, TikTok Shop
-   Strictly following Esolv Core Brand System (#0a0218, #0077ff, #f6027e, #00f0ff)
+   Strictly following Ezysolv Core Brand System (#0a0218, #0077ff, #f6027e, #00f0ff)
    ========================================================================== */
 
 :root {
@@ -9,9 +9,9 @@
   --color-brand-pink-bright: #ff3b8d;
   --color-cyan-glow: #00f0ff;
   --color-cyan-bright: #38bdf8;
-  --esolv-blue: #0077ff;
-  --esolv-blue-dark: #0052cc;
-  --esolv-blue-glow: rgba(0, 119, 255, 0.4);
+  --ezysolv-blue: #0077ff;
+  --ezysolv-blue-dark: #0052cc;
+  --ezysolv-blue-glow: rgba(0, 119, 255, 0.4);
 
   /* Platform Accent Theme Fallbacks */
   --theme-accent: #0077ff;
@@ -819,7 +819,7 @@
   color: #0f172a !important;
 }
 
-.td-highlight-esolv {
+.td-highlight-ezysolv {
   background: rgba(0, 119, 255, 0.05);
   font-weight: 700;
   color: #0a1629 !important;

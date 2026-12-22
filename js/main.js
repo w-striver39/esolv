@@ -1,5 +1,5 @@
 /**
- * GlobalEcomPro - Main Interactive Engine
+ * Ezysolv - Main Interactive Engine
  * High-performance, lightweight, vanilla JavaScript
  */
 

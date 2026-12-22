@@ -1,6 +1,6 @@
 /* ==========================================================================
-   Esolv - UK Company Formation Services Stylesheet (css/uk-formation.css)
-   100% Following Esolv Home Page & Logo Color Palette
+   Ezysolv - UK Company Formation Services Stylesheet (css/uk-formation.css)
+   100% Following Ezysolv Home Page & Logo Color Palette
    Fully Responsive & 60fps Performance Optimized
    ========================================================================== */
 
@@ -9,9 +9,9 @@
   --color-brand-pink-bright: #ff3b8d;
   --color-cyan-glow: #00f0ff;
   --color-cyan-bright: #38bdf8;
-  --esolv-blue: #0077ff;
-  --esolv-blue-dark: #0052cc;
-  --esolv-blue-glow: rgba(0, 119, 255, 0.4);
+  --ezysolv-blue: #0077ff;
+  --ezysolv-blue-dark: #0052cc;
+  --ezysolv-blue-glow: rgba(0, 119, 255, 0.4);
 }
 
 /* Page Wrapper */
@@ -116,7 +116,7 @@
   margin-bottom: 38px;
 }
 
-/* Primary Hero Button - Esolv Electric Royal Blue */
+/* Primary Hero Button - Ezysolv Electric Royal Blue */
 .btn-uk-primary {
   background: linear-gradient(135deg, #0077ff 0%, #0052cc 100%);
   color: #ffffff;
@@ -664,7 +664,7 @@
 }
 
 /* ==========================================================================
-   SECTION: COMPARISON MATRIX (Why Esolv vs Standard Formations)
+   SECTION: COMPARISON MATRIX (Why Ezysolv vs Standard Formations)
    ========================================================================== */
 .uk-comparison-section {
   padding: clamp(60px, 8vw, 100px) 0;

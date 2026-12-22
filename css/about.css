@@ -1,6 +1,6 @@
 /* ==========================================================================
-   ESOLV - ABOUT US DEDICATED STYLESHEET (css/about.css)
-   Strictly following Esolv Core Brand System (#0a0218, #0077ff, #f6027e, #00f0ff)
+   EZYSOLV - ABOUT US DEDICATED STYLESHEET (css/about.css)
+   Strictly following Ezysolv Core Brand System (#0a0218, #0077ff, #f6027e, #00f0ff)
    ========================================================================== */
 
 /* Base Page Body */
@@ -308,7 +308,7 @@
   font-weight: 500;
 }
 
-/* Hero Right Visual: The Esolv Global Node Card */
+/* Hero Right Visual: The Ezysolv Global Node Card */
 .about-hero-visual {
   position: relative;
   display: flex;
@@ -561,7 +561,7 @@
 }
 
 /* ==========================================================================
-   SECTION: THE ESOLV STORY & MILESTONES (Dark Section #0a0218)
+   SECTION: THE EZYSOLV STORY & MILESTONES (Dark Section #0a0218)
    ========================================================================== */
 .about-story-section {
   padding: clamp(65px, 8vw, 105px) 0;

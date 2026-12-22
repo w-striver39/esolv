@@ -1,5 +1,5 @@
 /**
- * Esolv — Advanced Motion & Animation Engine
+ * Ezysolv — Advanced Motion & Animation Engine
  * Scroll reveals, platform card 3D tilt, particle canvas,
  * ripple buttons, word-by-word reveals, scroll progress bar.
  */

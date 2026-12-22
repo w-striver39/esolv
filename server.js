@@ -66,7 +66,7 @@ const server = http.createServer((req, res) => {
 
 server.listen(PORT, '0.0.0.0', () => {
   console.log(`\n=================================================`);
-  console.log(`🚀 GlobalEcomPro Server Running!`);
+  console.log(`🚀 Ezysolv Server Running!`);
   console.log(`👉 Local:   http://localhost:${PORT}`);
   console.log(`👉 Network: http://127.0.0.1:${PORT}`);
   console.log(`=================================================\n`);
